@@ -55,8 +55,7 @@
     "build:android:prod": "pnpm dlx rimraf dist && APP_ENV=prod expo export --platform android --output-dir dist",
     "build:ios:test": "pnpm dlx rimraf dist && APP_ENV=test expo export --platform ios --output-dir dist",
     "build:ios:prod": "pnpm dlx rimraf dist && APP_ENV=prod expo export --platform ios --output-dir dist",
-    "reset-project": "node ./scripts/reset-project.js",
-    "lint": "expo lint"
+    "reset-project": "node ./scripts/reset-project.js"
   },
   "private": true
 }
